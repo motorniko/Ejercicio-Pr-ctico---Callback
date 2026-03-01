@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Funciones Callback</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Funciones Callback</h1>
+
+  <div class="container">
+
+    <section class="card">
+      <h2>1. Validar número</h2>
+      <input type="text" id="numeroValidar" placeholder="Ingrese un número">
+      <button onclick="validarNumero(mostrarResultadoValidacion)">Validar</button>
+      <div id="resultadoValidacion" class="resultado"></div>
+    </section>
+
+    <section class="card">
+      <h2>2. Sumatoria de impares</h2>
+      <input type="number" id="numeroImpares" placeholder="Ingrese un número">
+      <button onclick="ejecutarImpares()">Calcular</button>
+      <div id="resultadoImpares" class="resultado"></div>
+    </section>
+
+    <section class="card">
+      <h2>3. Sumatorias sucesivas</h2>
+      <input type="number" id="numeroSucesivas" placeholder="Ingrese un número">
+      <button onclick="ejecutarSucesivas()">Calcular</button>
+      <div id="resultadoSucesivas" class="resultado"></div>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
